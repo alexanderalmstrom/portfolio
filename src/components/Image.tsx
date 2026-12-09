@@ -11,11 +11,11 @@ import ImageContentful from './ImageContentful'
 interface ImageProps {
   entry?: ImageEntry
   loading?: 'lazy' | 'eager'
-  // The image also slides in from the right as it fades in, and waits to
-  // do so until it is in view.
+  // The image also slides in from below as it fades in, and waits to do so
+  // until it is in view.
   slide?: boolean
   // How many images slide in before this one in the same row, which
-  // starts with the one furthest to the right.
+  // starts with the one furthest to the left.
   stagger?: number
 }
 
