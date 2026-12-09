@@ -196,14 +196,10 @@ export default function Project() {
 
   // Going from one project to the next keeps this component mounted. The key
   // makes the page mount again, so its animations run as on a first visit.
-  // An image that is about to slide in reaches past the right edge of a
-  // small screen, which is cut off here so the page cannot scroll sideways.
   // The negative margin cancels the bottom padding of main (see Layout), so
   // the space below the cards is theirs alone.
   return (
-    <article
-      key={entry.sys.id}
-      className={cn('overflow-x-clip', hasNext ? '-mb-6' : 'sm:mb-10')}>
+    <article key={entry.sys.id} className={hasNext ? '-mb-6' : 'sm:mb-10'}>
       <Container>
         <Title>{entry.fields.name}</Title>
         {/* The last block gives up its bottom margin when cards follow,

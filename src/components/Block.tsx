@@ -7,7 +7,7 @@ import Hero from './Hero'
 interface BlockProps {
   entry?: BlockEntry
   loading?: 'lazy' | 'eager'
-  // Whether images slide in from the right (see Image).
+  // Whether images slide in from below (see Image).
   slide?: boolean
 }
 
